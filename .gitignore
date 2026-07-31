@@ -1,0 +1,27 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime/cache
+__pycache__/
+*.py[cod]
+.cache/
+node_modules/
+
+# Temporary exports
+*.tmp
+*.bak
